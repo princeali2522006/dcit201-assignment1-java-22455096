@@ -5,7 +5,7 @@
 **Course:** DCIT 201 – Programming I
 **Academic Year:** 2026/2027
 
-**GitHub Repository:** [Insert your public GitHub repository URL here]
+**GitHub Repository:** https://github.com/princeali2522006/dcit201-assignment1-java-22455096
 
 ## Project Description
 
